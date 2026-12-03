@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "project": "fodmap4assets",
+  "version": "unversioned",
+  "components": {
+    "assets": {
+      "path": ".",
+      "technology": "Static image assets",
+      "dependencies": [],
+      "destinations": {
+        "local": {
+          "provider": "local",
+          "enabled": true
+        }
+      }
+    }
+  },
+  "targets": [
+    {
+      "component": "assets",
+      "action": "test",
+      "phase": "local",
+      "destination": "local",
+      "command": "make test-assets-local",
+      "enabled": true,
+      "parameters": [],
+      "requirements": [
+        "GNU Make",
+        "Python 3"
+      ],
+      "description": "test assets local",
+      "disabled_reason": null
+    }
+  ]
+}
